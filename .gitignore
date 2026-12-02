@@ -1,0 +1,13 @@
+# Compiled files
+*.tfstate
+*.tfstate.backup
+
+# Module directory
+.terraform/
+.idea
+*.iml
+
+# OS / Terraform misc
+.DS_Store
+crash.log
+.terraform.lock.hcl
